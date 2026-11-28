@@ -213,11 +213,11 @@ export default {
       slug: 'waystation',
       title: 'The Uncharted Waystation',
       subtitle: 'Book One: Tidewater and Studio 205 • Book Two: Vaeloria',
-      directionsLabel: '3-Way Story Crossroads Edition • 4 Signposts',
+      directionsLabel: '3-Way Story Crossroads Edition • 15 Signposts',
       directionsCount: 3,
       eraLabel: '1999–2002 Tidewater Virginia & Twin-Moon Vaeloria',
       architectNote:
-        'Rowan & Iris’s Field Note: “Two months before Gwen turned eighteen—when Nolan’s controlling ex dragged him to the Norfolk bus station on a Tuesday-morning whim without calling forty-eight hours ahead for a wheelchair-accessible coach—your choices across Book One decide whether twenty-three-year-old Nolan breaks free in Norfolk and rides home in kind cabbie Denise Carter’s taxi, or endures the westbound Pathfinder route until sister Gwen and supervisor Mallory Walsh race west to bring him home. Every Book One trail leads Nolan, Gwen, and Mallory together into Studio 205 and barefoot across the 9:15 PM amber rift into Vaeloria—and Book Two’s nights and illustrations remember everything Nolan lived through on the way there.”',
+        'Rowan & Iris’s Field Note: “Two months before Gwen turned eighteen—when Nolan’s controlling ex dragged him to the Norfolk bus station on a Tuesday-morning whim without calling forty-eight hours ahead for a wheelchair-accessible coach—fifteen Story Crossroads across Book One and Book Two let you decide how and where Nolan breaks free: right in Norfolk with kind cabbie Denise Carter, across the Peninsula on CVTA and Colonial Triangle buses from Hampton, Newport News, or Williamsburg, by calling home from Richmond, Roanoke, Bristol, Nashville, St. Louis, Colby, Denver, or Salt Lake City, or when sister Gwen and Mallory Walsh race west to Pasco or Seattle. Use the Full Story Map in RaggieSoft Book Reader anytime to explore the entire branching tree.”',
       cover2x3: `${CDN_BASE}/raggiesoft-books/images/covers/2x3/waystation.jpg`,
       coverOg: `${CDN_BASE}/raggiesoft-books/images/covers/og/waystation.jpg`,
       sealUrl: `${CDN_BASE}/raggiesoft-books/images/logos/story-crossroads-seal-3way.svg`,
