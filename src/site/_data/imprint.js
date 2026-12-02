@@ -286,6 +286,39 @@ export default {
             'Restore an overgrown 1930s mossy stone springhouse beside cold artesian water and wild huckleberry slopes.'
         }
       ]
+    },
+    {
+      slug: 'rachel',
+      title: 'The Rachel Narrative',
+      subtitle: 'Bear & Bug • From Tidewater Base Camp to Puget Sound & Back Home',
+      directionsLabel: '2-Way Story Crossroads Edition • 4 Signposts',
+      directionsCount: 2,
+      eraLabel: '1995–2026 Virginia, Rhode Island & Pacific Northwest',
+      architectNote:
+        'Rowan & Iris’s Field Note: “Across three holiday winters—Portsmouth on Thanksgiving 2004, a snowy roadside motel in Middletown, Rhode Island at Christmas 2005, and a locked bathroom and train platform in Kent in November 2006—you help Jessica, Michael, and Rachel decide when to pull big-sister rank, send a five-foot-seven hoodie tripwire, or board the Seattle commuter train together. Every trail reunites all three siblings in Renton in time for Christmas.”',
+      cover2x3: `${CDN_BASE}/raggiesoft-books/images/covers/2x3/rachel.jpg`,
+      coverOg: `${CDN_BASE}/raggiesoft-books/images/covers/og/rachel.jpg`,
+      sealUrl: `${CDN_BASE}/raggiesoft-books/images/logos/story-crossroads-seal-2way.svg`,
+      readUrl: 'https://books.raggiesoft.com/rachel',
+      worldUrl: 'https://backstage.raggiesoft.com/books/rachel',
+      worldLabel: 'Explore The Rachel Narrative Backstage Archive',
+      worldIcon: '🧭',
+      synopsis:
+        'A multi-decade family chronicle following Michael and his fiercely protective sisters Rachel and Jessica—from childhood Base Camp grounding on Delaney Street to holiday Crossroads across Virginia, Rhode Island, and Puget Sound, and rebuilding life side by side.',
+      routes: [
+        {
+          badge: 'Signposts 1–3 • Early Family Extractions',
+          name: 'Guardian Rank (2004), Hoodie Tripwire (2005) & Full-Blast Kent Train (2006)',
+          summary:
+            'Pull rank as seventeen-year-old Rachel’s guardian in Portsmouth, trigger Jessica’s First Class flight to Rhode Island with a sixteen-word hoodie question, or ride the three-zone rail-to-545 transfer out to Building 35.'
+        },
+        {
+          badge: 'Established Storyline • Through the Storm',
+          name: 'Hold the Line & Race North Together',
+          summary:
+            'Follow the original journey through Portsmouth, Newport, and the 4:00 AM Kent rain to Bay Five in Renton and Rachel’s race north up Interstate 5—converging together on Sunset Boulevard for Christmas.'
+        }
+      ]
     }
   ],
 
