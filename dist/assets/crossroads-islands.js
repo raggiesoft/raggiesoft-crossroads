@@ -1230,6 +1230,23 @@ CrossroadsLiveSandbox = __decorateClass([
 var CDN_LOGOS = "https://assets.raggiesoft.com/raggiesoft-books/images/logos";
 var SEAL_SPECS = [
   {
+    id: "4way",
+    tabLabel: "4-Way Crossroads Seal",
+    heading: "4-Way Story Crossroads Medallion (Four-Horizon Editions)",
+    tagline: "Four alternating signpost boards & four diverging trails beneath the RaggieSoft star.",
+    whenUsed: "Stamped onto Story Crossroads novels where a defining crossroads opens four coequal life trajectories\u2014giving characters four complete, realistic ways to stand together and shape the years ahead.",
+    signpostAnatomy: [
+      "Four alternating Warm Brass directional boards pointing upper-left, upper-right, lower-left, and lower-right.",
+      "Four diverging path arcs beneath the signpost pedestal representing four full-length storylines.",
+      "Deep Compass Teal (#0F4C5C) field with twin brass rings and four-point star separators."
+    ],
+    exampleNote: "Featured on Beyond Words (Alex, Megan & Chlo\xE9 \u2014 Senior College Crossroads).",
+    emblemUrl: `${CDN_LOGOS}/story-crossroads-logo-4way-512.png`,
+    emblemAlt: "Open golden-lit book with a four-directional teal and warm brass signpost rising from its pages beneath a four-point star",
+    sealUrl: `${CDN_LOGOS}/story-crossroads-seal-4way.svg`,
+    sealAlt: "Circular RaggieSoft Story Crossroads 4-Way cover medallion in Deep Compass Teal and Warm Brass"
+  },
+  {
     id: "3way",
     tabLabel: "3-Way Crossroads Seal",
     heading: "3-Way Story Crossroads Medallion (Multi-Route Editions)",
@@ -1267,7 +1284,7 @@ var SEAL_SPECS = [
 var CrossroadsSealExplorer = class extends i4 {
   constructor() {
     super(...arguments);
-    this.activeId = "3way";
+    this.activeId = "4way";
   }
   handleTabKeydown(e5, index) {
     let nextIndex = index;
@@ -1613,12 +1630,14 @@ if (document.readyState === "loading") {
  * ============================================================================
  * PLAIN-ENGLISH OVERVIEW (100-LEVEL WAI-ARIA TABS INSIDE SHADOW DOM):
  *   What does `<crossroads-seal-explorer>` do?
- *     Every RaggieSoft Story Crossroads book cover carries one of two official
+ *     Every RaggieSoft Story Crossroads book cover carries one of three official
  *     Deep Compass Teal (`#0F4C5C`) and Warm Brass (`#E3B27C`) medallions:
- *       1. **2-Way Story Crossroads** (two-board signpost for binary Option A /
- *          Option B turning points).
- *       2. **3-Way Story Crossroads** (three-board signpost for multi-route
- *          turning points like *Cedar Run*).
+ *       1. **4-Way Story Crossroads** (four-board signpost for four-way turning
+ *          points like *Beyond Words*).
+ *       2. **3-Way Story Crossroads** (three-board signpost for three-route
+ *          turning points like *The Uncharted Waystation* and *Cedar Run*).
+ *       3. **2-Way Story Crossroads** (two-board signpost for binary Option A /
+ *          Option B turning points like *The Rachel Narrative*).
  *
  *   How Accessible Keyboard Navigation Works Inside This Custom Element:
  *     - Implements the WAI-ARIA Tabs pattern (`role="tablist"`, `role="tab"`,

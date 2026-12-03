@@ -31,8 +31,10 @@ export default {
   logos: {
     emblem2Way: `${CDN_BASE}/raggiesoft-books/images/logos/story-crossroads-logo-2way-512.png`,
     emblem3Way: `${CDN_BASE}/raggiesoft-books/images/logos/story-crossroads-logo-3way-512.png`,
+    emblem4Way: `${CDN_BASE}/raggiesoft-books/images/logos/story-crossroads-logo-4way-512.png`,
     seal2Way: `${CDN_BASE}/raggiesoft-books/images/logos/story-crossroads-seal-2way.svg`,
-    seal3Way: `${CDN_BASE}/raggiesoft-books/images/logos/story-crossroads-seal-3way.svg`
+    seal3Way: `${CDN_BASE}/raggiesoft-books/images/logos/story-crossroads-seal-3way.svg`,
+    seal4Way: `${CDN_BASE}/raggiesoft-books/images/logos/story-crossroads-seal-4way.svg`
   },
 
   /**
@@ -63,10 +65,10 @@ export default {
     },
     {
       url: '/seals',
-      label: '2-Way & 3-Way Seals',
-      seoTitle: '2-Way & 3-Way Compass Seals | Story Crossroads',
+      label: '2-, 3- & 4-Way Seals',
+      seoTitle: '2-Way, 3-Way & 4-Way Compass Seals | Story Crossroads',
       seoDescription:
-        'Iris Hawthorne walks you through the Deep Compass Teal and Warm Brass medallions stamped on 2-Way and 3-Way Story Crossroads editions.'
+        'Iris Hawthorne walks you through the Deep Compass Teal and Warm Brass medallions stamped on 2-Way, 3-Way, and 4-Way Story Crossroads editions.'
     },
     {
       url: '/catalog',
@@ -324,32 +326,44 @@ export default {
       slug: 'alex-chloe',
       title: 'Beyond Words',
       subtitle: 'Alex, Megan & Chloé • Sixty Years Across Virginia, Puget Sound & the Eastern Townships',
-      directionsLabel: '2-Way Story Crossroads Edition • 7 Signposts',
-      directionsCount: 2,
+      directionsLabel: '4-Way Story Crossroads Edition • 7 Signposts',
+      directionsCount: 4,
       eraLabel: '1990–2057 Virginia Beach, Stanstead & Lynnwood',
       architectNote:
-        'Rowan & Iris’s Field Note: “Across seven Lantern Signposts spanning more than six decades, you help Alex Miller, his fiercely loyal cousin Megan Carter, and Chloé Mason shape every major turning point: pitch the Tidewater Trio plan across VDU and CCHR in October 2002, accept lifelong friend Sarah Jenkins’s CCHR library lifeline in September 2003 before Vera can isolate Alex, send Megan down Interstate 264 with boardwalk fries, stay west in Lynnwood in 2004, decide sudden-death hockey overtime in Montréal in 2010, hold Pinnacle Health Assurance to a public DME reform charter in 2028, and choose between year-round Lake Memphremagog or seasonal Cascadia–Cantons winters in 2030.”',
+        'Rowan & Iris’s Field Note: “Leading off with our flagship four-way Senior College Crossroads on Lisa Court—and spanning seven Lantern Signposts across six decades—you help Alex Miller, his fiercely loyal cousin Megan Carter, and Chloé Mason choose every defining road: keep Chloé stubbornly side-by-side with Alex at CCHR until both are ready for a four-year university, enroll both directly at VDU under the local commuter exemption with Megan moving into Lisa Court’s spare bedroom and an OEA freshman car exemption, split VDU and CCHR commutes with Megan driving, or test the two-coast plan through Sarah Jenkins’s library lifeline, Lisa Court boardwalk fries, Lynnwood, Montréal overtime, Pinnacle’s DME charter, and Lake Memphremagog.”',
       cover2x3: `${CDN_BASE}/raggiesoft-books/images/covers/2x3/alex-chloe.jpg`,
       coverOg: `${CDN_BASE}/raggiesoft-books/images/covers/og/alex-chloe.jpg`,
-      sealUrl: `${CDN_BASE}/raggiesoft-books/images/logos/story-crossroads-seal-2way.svg`,
+      sealUrl: `${CDN_BASE}/raggiesoft-books/images/logos/story-crossroads-seal-4way.svg`,
       readUrl: 'https://books.raggiesoft.com/alex-chloe',
       worldUrl: 'https://backstage.raggiesoft.com/books/alex-chloe',
       worldLabel: 'Explore Beyond Words Backstage Archive',
       worldIcon: '📖',
       synopsis:
-        'A sixty-year coming-of-age Story Crossroads interactive novel following Alex Miller, his protective older cousin Megan Carter, and his childhood best friend and wife Chloé Mason—from a Rhode Island kindergarten oak tree and the split-nation library of Stanstead, Québec to building Echo Bridge Axon and a binational wildlife sanctuary together.',
+        'A sixty-year coming-of-age Story Crossroads interactive novel following Alex Miller, his protective older cousin Megan Carter, and his childhood best friend and wife Chloé Mason—from kindergarten recess and late-shift sleepovers at Aunt Karen’s house to Stanstead, Québec, Echo Bridge Axon, and a binational wildlife sanctuary.',
       routes: [
         {
-          badge: 'Signposts 1–4 • College & Trusted Anchors (2002–2004)',
-          name: 'Tidewater Trio, Sarah’s CCHR Lifeline, Lisa Court Intercept & Puget Sound',
+          badge: 'Signpost 1 • Option 1 • Side-by-Side at CCHR',
+          name: 'Stubbornly Inseparable: Chloé Refuses Any Separation',
           summary:
-            'Keep the trio together at VDU and CCHR, accept Sarah Jenkins’s steady library-carrel friendship in Fall 2003, send Megan to Lisa Court before 6:15 PM, or build a Puget Sound foothold in Lynnwood.'
+            'Stay right on Lisa Court and enroll together at CCHR Virginia Beach from Day One—claiming the seat beside Alex so Vera never gets a foothold until both are ready for a four-year university.'
         },
         {
-          badge: 'Signposts 5–7 • Rivalry, Reform & Sanctuary (2010–2030)',
-          name: 'Montréal Overtime Bet, Public DME Charter & Memphremagog Horizons',
+          badge: 'Signpost 1 • Option 2 • Both at VDU + OEA Car Permit',
+          name: 'Three Admirals on Lisa Court & Taking Turns at the Wheel',
           summary:
-            'Settle sudden-death overtime in La Taverne des Voyageurs, answer Pinnacle with an audited standing-wheelchair reform charter, and choose year-round or snow-goose life on Lake Memphremagog.'
+            'Enroll together as VDU commuter freshmen while Megan moves into Lisa Court’s spare bedroom and OEA grants Alex an accessible freshman car exemption.'
+        },
+        {
+          badge: 'Signpost 1 • Option 3 • VDU + CCHR Commuter Trio',
+          name: 'Megan Moves to Lisa Court & Drives Chloé to VDU',
+          summary:
+            'Keep Chloé on Lisa Court under VDU’s local commuter exemption with senior Megan driving her up I-264 while Alex starts ten minutes away at CCHR.'
+        },
+        {
+          badge: 'Signpost 1 • Option 4 + Signposts 2–7',
+          name: 'Two Coasts, Sarah’s Lifeline, Montréal Overtime & Memphremagog',
+          summary:
+            'Follow the two-coast plan into Sarah Jenkins’s CCHR library lifeline, Megan’s boardwalk-fries intercept, staying west in Lynnwood, sudden-death hockey overtime, and Lake Memphremagog.'
         }
       ]
     }
