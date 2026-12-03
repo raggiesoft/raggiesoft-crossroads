@@ -291,11 +291,11 @@ export default {
       slug: 'rachel',
       title: 'The Rachel Narrative',
       subtitle: 'Bear & Bug • From Tidewater Base Camp to Puget Sound & Back Home',
-      directionsLabel: '2-Way Story Crossroads Edition • 4 Signposts',
+      directionsLabel: '2-Way Story Crossroads Edition • 5 Signposts',
       directionsCount: 2,
       eraLabel: '1995–2026 Virginia, Rhode Island & Pacific Northwest',
       architectNote:
-        'Rowan & Iris’s Field Note: “Across three holiday winters—Portsmouth on Thanksgiving 2004, a snowy roadside motel in Middletown, Rhode Island at Christmas 2005, and a locked bathroom and train platform in Kent in November 2006—you help Jessica, Michael, and Rachel decide when to pull big-sister rank, send a five-foot-seven hoodie tripwire, or board the Seattle commuter train together. Every trail reunites all three siblings in Renton in time for Christmas.”',
+        'Rowan & Iris’s Field Note: “Starting at the Delaney Street dining room table in August 2001—where catching a missing Newport, Rhode Island loophole keeps sixteen-year-old Michael and fourteen-year-old Rachel permanently together through high school and brings them west at Jessica’s invitation—and continuing across Portsmouth on Thanksgiving 2004, Middletown at Christmas 2005, and Kent in November 2006, every trail reunites all three siblings in Renton in time for Christmas.”',
       cover2x3: `${CDN_BASE}/raggiesoft-books/images/covers/2x3/rachel.jpg`,
       coverOg: `${CDN_BASE}/raggiesoft-books/images/covers/og/rachel.jpg`,
       sealUrl: `${CDN_BASE}/raggiesoft-books/images/logos/story-crossroads-seal-2way.svg`,
@@ -307,16 +307,49 @@ export default {
         'A multi-decade family chronicle following Michael and his fiercely protective sisters Rachel and Jessica—from childhood Base Camp grounding on Delaney Street to holiday Crossroads across Virginia, Rhode Island, and Puget Sound, and rebuilding life side by side.',
       routes: [
         {
-          badge: 'Signposts 1–3 • Early Family Extractions',
-          name: 'Guardian Rank (2004), Hoodie Tripwire (2005) & Full-Blast Kent Train (2006)',
+          badge: 'Signpost 1 • Unbroken Sibling Custody (2001)',
+          name: 'Spot the Newport Loophole, Brush Past the Roper & Ride Route 212A',
           summary:
-            'Pull rank as seventeen-year-old Rachel’s guardian in Portsmouth, trigger Jessica’s First Class flight to Rhode Island with a sixteen-word hoodie question, or ride the three-zone rail-to-545 transfer out to Building 35.'
+            'Slash the one-and-one custody split before Thursday’s notary stamp so Tom flies west alone—keeping Michael and Rachel together through Northwood High, politely turning down a stranger’s seat swap on brother-sister movie night, and flying west at Jessica’s invitation to meet Kristin on TAPS Route 212A.'
         },
         {
-          badge: 'Established Storyline • Through the Storm',
-          name: 'Hold the Line & Race North Together',
+          badge: 'Signposts 2–5 • Holiday Extractions & Established Storyline',
+          name: 'Guardian Rank (2004), Hoodie Tripwire (2005), Full-Blast Kent Train, or Race North Together',
           summary:
-            'Follow the original journey through Portsmouth, Newport, and the 4:00 AM Kent rain to Bay Five in Renton and Rachel’s race north up Interstate 5—converging together on Sunset Boulevard for Christmas.'
+            'On the separation timeline, pull guardian rank in Portsmouth, trigger Jessica’s flight to Rhode Island with a sixteen-word hoodie text, board the morning commuter train out of Kent, or follow the original 4:00 AM Renton reunion—all converging on Sunset Boulevard for Christmas.'
+        }
+      ]
+    },
+    {
+      slug: 'alex-chloe',
+      title: 'Beyond Words',
+      subtitle: 'Alex, Megan & Chloé • Sixty Years Across Virginia, Puget Sound & the Eastern Townships',
+      directionsLabel: '2-Way Story Crossroads Edition • 7 Signposts',
+      directionsCount: 2,
+      eraLabel: '1990–2057 Virginia Beach, Stanstead & Lynnwood',
+      architectNote:
+        'Rowan & Iris’s Field Note: “Across seven Lantern Signposts spanning more than six decades, you help Alex Miller, his fiercely loyal cousin Megan Carter, and Chloé Mason shape every major turning point: pitch the Tidewater Trio plan across VDU and CCHR in October 2002, accept lifelong friend Sarah Jenkins’s CCHR library lifeline in September 2003 before Vera can isolate Alex, send Megan down Interstate 264 with boardwalk fries, stay west in Lynnwood in 2004, decide sudden-death hockey overtime in Montréal in 2010, hold Pinnacle Health Assurance to a public DME reform charter in 2028, and choose between year-round Lake Memphremagog or seasonal Cascadia–Cantons winters in 2030.”',
+      cover2x3: `${CDN_BASE}/raggiesoft-books/images/covers/2x3/alex-chloe.jpg`,
+      coverOg: `${CDN_BASE}/raggiesoft-books/images/covers/og/alex-chloe.jpg`,
+      sealUrl: `${CDN_BASE}/raggiesoft-books/images/logos/story-crossroads-seal-2way.svg`,
+      readUrl: 'https://books.raggiesoft.com/alex-chloe',
+      worldUrl: 'https://backstage.raggiesoft.com/books/alex-chloe',
+      worldLabel: 'Explore Beyond Words Backstage Archive',
+      worldIcon: '📖',
+      synopsis:
+        'A sixty-year coming-of-age Story Crossroads interactive novel following Alex Miller, his protective older cousin Megan Carter, and his childhood best friend and wife Chloé Mason—from a Rhode Island kindergarten oak tree and the split-nation library of Stanstead, Québec to building Echo Bridge Axon and a binational wildlife sanctuary together.',
+      routes: [
+        {
+          badge: 'Signposts 1–4 • College & Trusted Anchors (2002–2004)',
+          name: 'Tidewater Trio, Sarah’s CCHR Lifeline, Lisa Court Intercept & Puget Sound',
+          summary:
+            'Keep the trio together at VDU and CCHR, accept Sarah Jenkins’s steady library-carrel friendship in Fall 2003, send Megan to Lisa Court before 6:15 PM, or build a Puget Sound foothold in Lynnwood.'
+        },
+        {
+          badge: 'Signposts 5–7 • Rivalry, Reform & Sanctuary (2010–2030)',
+          name: 'Montréal Overtime Bet, Public DME Charter & Memphremagog Horizons',
+          summary:
+            'Settle sudden-death overtime in La Taverne des Voyageurs, answer Pinnacle with an audited standing-wheelchair reform charter, and choose year-round or snow-goose life on Lake Memphremagog.'
         }
       ]
     }
