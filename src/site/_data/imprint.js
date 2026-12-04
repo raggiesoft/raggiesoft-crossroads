@@ -326,11 +326,11 @@ export default {
       slug: 'alex-chloe',
       title: 'Beyond Words',
       subtitle: 'Alex, Megan & Chloé • Sixty Years Across Virginia, Puget Sound & the Eastern Townships',
-      directionsLabel: '4-Way Story Crossroads Edition • 7 Signposts',
+      directionsLabel: '4-Way Story Crossroads Edition • 8 Signposts',
       directionsCount: 4,
       eraLabel: '1990–2057 Virginia Beach, Stanstead & Lynnwood',
       architectNote:
-        'Rowan & Iris’s Field Note: “Leading off with our flagship four-way Senior College Crossroads on Lisa Court—and spanning seven Lantern Signposts across six decades—you help Alex Miller, his fiercely loyal cousin Megan Carter, and Chloé Mason choose every defining road: keep Chloé stubbornly side-by-side with Alex at CCHR until both are ready for a four-year university, enroll both directly at VDU under the local commuter exemption with Megan moving into Lisa Court’s spare bedroom and an OEA freshman car exemption, split VDU and CCHR commutes with Megan driving, or test the two-coast plan through Sarah Jenkins’s library lifeline, Lisa Court boardwalk fries, Lynnwood, Montréal overtime, Pinnacle’s DME charter, and Lake Memphremagog.”',
+        'Rowan & Iris’s Field Note: “Leading off with our flagship four-way Senior College Crossroads on Lisa Court—and spanning eight Lantern Signposts all the way to two unmarked U.S. and Canadian editions on the split-nation border library shelf—you help Alex Miller, his fiercely loyal cousin Megan Carter, and Chloé Mason choose every defining road: keep Chloé stubbornly side-by-side with Alex at CCHR until both are ready for a four-year university, enroll both directly at VDU under the local commuter exemption with Megan moving into Lisa Court’s spare bedroom and an OEA freshman car exemption, split VDU and CCHR commutes with Megan driving, or test the two-coast plan through Sarah Jenkins’s library lifeline, Lisa Court boardwalk fries, Lynnwood, Montréal overtime, Pinnacle’s DME charter, Lake Memphremagog, and the final Beanie vs. Toque edition.”',
       cover2x3: `${CDN_BASE}/raggiesoft-books/images/covers/2x3/alex-chloe.jpg`,
       coverOg: `${CDN_BASE}/raggiesoft-books/images/covers/og/alex-chloe.jpg`,
       sealUrl: `${CDN_BASE}/raggiesoft-books/images/logos/story-crossroads-seal-4way.svg`,
@@ -360,10 +360,10 @@ export default {
             'Keep Chloé on Lisa Court under VDU’s local commuter exemption with senior Megan driving her up I-264 while Alex starts ten minutes away at CCHR.'
         },
         {
-          badge: 'Signpost 1 • Option 4 + Signposts 2–7',
-          name: 'Two Coasts, Sarah’s Lifeline, Montréal Overtime & Memphremagog',
+          badge: 'Signpost 1 • Option 4 + Signposts 2–8',
+          name: 'Two Coasts, Sarah’s Lifeline, Montréal Overtime & Split-Nation Finale',
           summary:
-            'Follow the two-coast plan into Sarah Jenkins’s CCHR library lifeline, Megan’s boardwalk-fries intercept, staying west in Lynnwood, sudden-death hockey overtime, and Lake Memphremagog.'
+            'Follow the two-coast plan into Sarah Jenkins’s CCHR library lifeline, Megan’s boardwalk-fries intercept, Lynnwood, sudden-death hockey overtime, Lake Memphremagog, and the unmarked U.S. Beanie vs. Canadian Toque edition.'
         }
       ]
     }
