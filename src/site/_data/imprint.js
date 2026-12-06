@@ -366,6 +366,39 @@ export default {
             'Follow the two-coast plan into Sarah Jenkins’s CCHR library lifeline, Megan’s boardwalk-fries intercept, Lynnwood, sudden-death hockey overtime, Lake Memphremagog, and the unmarked U.S. Beanie vs. Canadian Toque edition.'
         }
       ]
+    },
+    {
+      slug: 'nichole',
+      title: 'Nichole',
+      subtitle: 'The Bennett Machine • Five Signposts Across Shenandoah, Tidewater, New Jersey & Rhode Island',
+      directionsLabel: '2-Way Story Crossroads Edition • 5 Signposts',
+      directionsCount: 2,
+      eraLabel: '1990–2058 Virginia, New Jersey & Rhode Island',
+      architectNote:
+        'Rowan & Iris’s Field Note: “Patrick and Nichole Bennett have one unbreakable law across every trail on our drafting table: they never, ever separate. Across five Story Crossroads combining full regional life horizons with diamond reconvergences, you choose where the Bennett Machine plants its lifelong stronghold—building a step-free farmhouse wing beside Otis, Barnaby, Buster, and Scout in the Shenandoah Valley while commuting to SVU; staying home on Delaney Street as VDU Monarch commuters; moving into a New Brunswick garden condo with Aunt Carol at Raritan State; keeping Uncle Mark’s adapted Portsmouth Fortress as a thirty-eight-year family home instead of downtown loft living; or turning Patrick’s childhood cutting-board Travel Keyboard into the Cornerstone Voice tablet app for non-speaking kids worldwide.”',
+      cover2x3: `${CDN_BASE}/raggiesoft-books/images/covers/2x3/nichole.jpg`,
+      coverOg: `${CDN_BASE}/raggiesoft-books/images/covers/og/nichole.jpg`,
+      sealUrl: `${CDN_BASE}/raggiesoft-books/images/logos/story-crossroads-seal-2way.svg`,
+      readUrl: 'https://books.raggiesoft.com/nichole',
+      worldUrl: 'https://books.raggiesoft.com/harbor-line-bennetts',
+      worldLabel: 'Read Companion Volume: Harbor Line (The Great Beyond)',
+      worldIcon: '🚂',
+      synopsis:
+        'A sixty-eight-year Story Crossroads interactive novel chronicling fraternal twins Nichole and Patrick Bennett—the indivisible two-person operating unit known as the Bennett Machine—from childhood summers on Sherry and Aunt Carol’s Shenandoah Valley farm to five life-shaping Crossroads across college, engineering, caregiving, and an unbroken Valentine’s Day 2058 legacy.',
+      routes: [
+        {
+          badge: 'Signposts 1–3 • Open Regional Life Horizons (2003–2058)',
+          name: 'Shenandoah Farm & SVU, Tidewater VDU Homefront, or Aunt Carol’s Raritan State Condo',
+          summary:
+            'Plant the Bennett Machine permanently on Sherry’s Annex farm thirty minutes south of Shenandoah Valley University, claim Virginia Dominion University from Delaney Street, or team up with Aunt Carol in a step-free New Brunswick garden condo.'
+        },
+        {
+          badge: 'Signposts 4 & 5 • Rhode Island Diamond Rejoins (2004–2058)',
+          name: 'Thirty-Eight Years in Portsmouth With Uncle Mark & The Cornerstone Voice App',
+          summary:
+            'Keep West Main Road in Portsmouth lively alongside Uncle Mark instead of leasing downtown Unit 404, and publish the cutting-board-inspired Cornerstone Voice tablet app worldwide while guarding your quiet two-partner sanctuary.'
+        }
+      ]
     }
   ],
 
@@ -377,9 +410,9 @@ export default {
       name: 'RaggieSoft Story Crossroads',
       badge: 'Stewarded by Rowan & Iris Hawthorne',
       description:
-        'Standalone interactive novels built from day one around reader-chosen Crossroads routes—marked with Iris’s circular Deep Compass Teal and Warm Brass medallion.',
-      href: 'https://crossroads.raggiesoft.com/catalog',
-      cta: 'Browse Story Crossroads'
+        'Standalone interactive novels built around coequal Crossroads routes and diamond reconvergences—now with its own dedicated shelf inside RaggieSoft Book Reader.',
+      href: 'https://books.raggiesoft.com/story-crossroads',
+      cta: 'Open Story Crossroads Shelf'
     },
     {
       name: 'Ocean View Archives',
