@@ -23,6 +23,7 @@
 #}
 {%- set canonicalUrl = imprint.siteOrigin + (canonicalPath or '') -%}
 {%- set metaImage = ogImage or imprint.heroImage -%}
+{%- set metaImageType = "image/png" if (".png" in (metaImage | lower)) else ("image/webp" if (".webp" in (metaImage | lower)) else "image/jpeg") -%}
 {%- set schemaGraph = {
   "@context": "https://schema.org",
   "@graph": [
@@ -98,6 +99,8 @@
     <meta property="og:description" content="{{ seoDescription }}" />
     <meta property="og:url" content="{{ canonicalUrl }}" />
     <meta property="og:image" content="{{ metaImage }}" />
+    <meta property="og:image:secure_url" content="{{ metaImage }}" />
+    <meta property="og:image:type" content="{{ metaImageType }}" />
     <meta property="og:image:width" content="1200" />
     <meta property="og:image:height" content="675" />
     <meta property="og:image:alt" content="{{ seoTitle }}" />
