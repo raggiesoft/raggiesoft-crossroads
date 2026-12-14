@@ -253,12 +253,12 @@ export default {
     {
       slug: 'cedar-run',
       title: 'Cedar Run',
-      subtitle: 'Book One: First Foothold in the Valley',
-      directionsLabel: '3-Way Story Crossroads Edition',
+      subtitle: 'Episode One: Summer Sanctuary & Nine Homestead Combinations',
+      directionsLabel: '3-Way Diamond Crossroads Edition',
       directionsCount: 3,
       eraLabel: 'Summer 2000 • Northeast Washington Wilderness',
       architectNote:
-        'Rowan & Iris’s Field Note: “Luke, Tessa, and Sadie Bridger refused to let anyone split the three of them apart at eighteen. At their first Crossroads, you help all three triplets choose where in the valley to build their shelter together.”',
+        'Rowan & Iris’s Field Note: “Luke, Tessa, and Sadie Bridger refused to let anyone split the three of them apart at eighteen. Across two 3-way Story Crossroads diamonds that diverge and rejoin seamlessly, you help the triplets choose both their high-ground shelter before July’s forty-hour floodstorm and their August homestead craft.”',
       cover2x3: `${CDN_BASE}/raggiesoft-books/images/covers/2x3/cedar-run.jpg`,
       coverOg: `${CDN_BASE}/raggiesoft-books/images/covers/og/cedar-run.jpg`,
       sealUrl: `${CDN_BASE}/raggiesoft-books/images/logos/story-crossroads-seal-3way.svg`,
