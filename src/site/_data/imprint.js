@@ -253,12 +253,12 @@ export default {
     {
       slug: 'cedar-run',
       title: 'Cedar Run',
-      subtitle: 'Episode One: Summer Sanctuary & Nine Homestead Combinations',
-      directionsLabel: '3-Way Diamond Crossroads Edition',
+      subtitle: 'Episodes One & Two: Summer Sanctuary Through First Snow (27 Homestead Combinations)',
+      directionsLabel: '3-Way Diamond Crossroads Edition • 3 Signposts',
       directionsCount: 3,
-      eraLabel: 'Summer 2000 • Northeast Washington Wilderness',
+      eraLabel: 'June – November 2000 • Northeast Washington Wilderness',
       architectNote:
-        'Rowan & Iris’s Field Note: “Luke, Tessa, and Sadie Bridger refused to let anyone split the three of them apart at eighteen. Across two 3-way Story Crossroads diamonds that diverge and rejoin seamlessly, you help the triplets choose both their high-ground shelter before July’s forty-hour floodstorm and their August homestead craft.”',
+        'Rowan & Iris’s Field Note: “Luke, Tessa, and Sadie Bridger refused to let anyone split the three of them apart at eighteen—and soon earned a fluffy-tailed bushy-tailed woodrat roommate named Pebble who claimed both their rafters and her three pet humans. Across three 3-way Story Crossroads diamonds that diverge and rejoin seamlessly from June through November’s eight-inch first snowfall, you choose their high-ground shelter before July’s forty-hour floodstorm, their August preservation craft, and their October winterization project.”',
       cover2x3: `${CDN_BASE}/raggiesoft-books/images/covers/2x3/cedar-run.jpg`,
       coverOg: `${CDN_BASE}/raggiesoft-books/images/covers/og/cedar-run.jpg`,
       sealUrl: `${CDN_BASE}/raggiesoft-books/images/logos/story-crossroads-seal-3way.svg`,
