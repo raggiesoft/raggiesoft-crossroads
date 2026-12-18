@@ -290,39 +290,6 @@ export default {
       ]
     },
     {
-      slug: 'rachel',
-      title: 'The Rachel Narrative',
-      subtitle: 'Bear & Bug • From Tidewater Base Camp to Puget Sound & Back Home',
-      directionsLabel: '2-Way Story Crossroads Edition • 7 Signposts',
-      directionsCount: 2,
-      eraLabel: '1995–2026 Virginia, Rhode Island & Pacific Northwest',
-      architectNote:
-        'Rowan & Iris’s Field Note: “Starting at the Delaney Street dining room table in August 2001—where catching a missing Newport, Rhode Island loophole keeps sixteen-year-old Michael and fourteen-year-old Rachel permanently together through high school—or inside Norfolk’s Roper Performing Arts Center in September 2004 where solo Michael keeps his number private out of respect for Ashley, and continuing across Thanksgiving 2004, a five-bus Monday night escape out of Portsmouth on December 20, Middletown at Christmas 2005, and Kent in November 2006, every trail reunites all three siblings in Renton in time for Christmas.”',
-      cover2x3: `${CDN_BASE}/raggiesoft-books/images/covers/2x3/rachel.jpg`,
-      coverOg: `${CDN_BASE}/raggiesoft-books/images/covers/og/rachel.jpg`,
-      sealUrl: `${CDN_BASE}/raggiesoft-books/images/logos/story-crossroads-seal-2way.svg`,
-      readUrl: 'https://books.raggiesoft.com/rachel',
-      worldUrl: 'https://backstage.raggiesoft.com/books/rachel',
-      worldLabel: 'Explore The Rachel Narrative Backstage Archive',
-      worldIcon: '🧭',
-      synopsis:
-        'A multi-decade family chronicle following Michael and his fiercely protective sisters Rachel and Jessica—from childhood Base Camp grounding on Delaney Street to holiday Crossroads across Virginia, Rhode Island, and Puget Sound, and rebuilding life side by side.',
-      routes: [
-        {
-          badge: 'Signposts 1 & 2 • Zero-Trap Paths (2001 & Sept 2004)',
-          name: 'Unbroken Custody (2001) or Spoken For Out of Respect for Ashley at the Roper (2004)',
-          summary:
-            'Keep Michael and Rachel together on Delaney Street so brother-sister movie night brushes past the Roper lobby—or let solo nineteen-year-old Michael politely decline trading numbers out of loyalty to Ashley and catch CVTA Route 2 home—flying west by choice to meet Kristin on TAPS Route 212A.'
-        },
-        {
-          badge: 'Signposts 3–7 • Five-Bus Escape, Holiday Lifelines & Kent',
-          name: 'Guardian Rank, Last 6:45 PM Route 85 to ORF, Hoodie Tripwire, or Kent Train',
-          summary:
-            'Pull guardian rank on Thanksgiving 2004, draw the line over your sisters on Monday evening December 20 and ride five CVTA buses (85 → 47 → 45 → 20 → 15) to the Leisure Inn Norfolk Airport for a one-way flight, trigger Jessica’s Rhode Island flight in 2005, or escape Kent—all converging on Sunset Boulevard for Christmas.'
-        }
-      ]
-    },
-    {
       slug: 'alex-chloe',
       title: 'Beyond Words',
       subtitle: 'Alex, Megan & Chloé • Sixty Years Across Virginia, Puget Sound & the Eastern Townships',
